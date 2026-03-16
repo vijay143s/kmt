@@ -1,0 +1,125 @@
+.headerBg {
+  background: linear-gradient(135deg, #3b79b9 0%, #ff9c00 100%);
+  color: white;
+  padding: 8rem 0 4rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.aboutContent {
+  padding: 5rem 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #3b79b9;
+}
+
+.content p {
+  color: var(--text-gray);
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.imagePlaceholder {
+  width: 100%;
+  height: 500px;
+  background-color: var(--border-color);
+  border-radius: 20px;
+  background: url(https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=1200) center/cover;
+  box-shadow: 0 20px 40px rgba(59, 121, 185, 0.12);
+}
+
+.values {
+  background: var(--bg-light);
+  padding: 5rem 0;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.valueCard {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  text-align: center;
+  border-top: 4px solid #ff9c00;
+}
+
+.valueIcon {
+  font-size: 2.5rem;
+  color: #3b79b9;
+  margin-bottom: 1rem;
+}
+
+.valueCard h3 {
+  margin-bottom: 1rem;
+  color: #3b79b9;
+  font-weight: 700;
+}
+
+.valueCard p {
+  color: var(--text-gray);
+}
+
+.team {
+  padding: 5rem 0;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.teamMember {
+  text-align: center;
+}
+
+.memberImg {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  background-color: var(--border-color);
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(59, 121, 185, 0.15);
+}
+
+.memberRole {
+  color: #3b79b9;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+@media screen and (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

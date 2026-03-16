@@ -1,0 +1,96 @@
+.headerBg {
+  background: linear-gradient(135deg, #3b79b9 0%, #ff9c00 100%);
+  color: white;
+  padding: 8rem 0 4rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cultureSection {
+  padding: 5rem 0;
+  background-color: var(--bg-light);
+}
+
+.cultureGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.cultureCard {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  text-align: center;
+  border-top: 4px solid #ff9c00;
+}
+
+.jobsSection {
+  padding: 5rem 0;
+  background-color: white;
+}
+
+.jobList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.jobCard {
+  border: 1px solid var(--border-color);
+  padding: 2rem;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: var(--transition-smooth);
+}
+
+.jobCard:hover {
+  border-color: #3b79b9;
+  box-shadow: 0 10px 30px rgba(59, 121, 185, 0.1);
+}
+
+@media screen and (max-width: 768px) {
+  .jobCard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+}
+
+.jobInfo h3 {
+  font-size: 1.5rem;
+  color: #3b79b9;
+  margin-bottom: 0.5rem;
+}
+
+.jobMeta {
+  display: flex;
+  gap: 1rem;
+  color: var(--text-gray);
+  font-size: 0.9rem;
+}
+
+.jobTag {
+  background: #fff3e0;
+  color: #e65100;
+  padding: 0.25rem 0.75rem;
+  border-radius: 5px;
+  font-weight: 500;
+}

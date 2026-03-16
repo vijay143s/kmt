@@ -1,0 +1,127 @@
+.headerBg {
+  background: linear-gradient(135deg, #3b79b9 0%, #ff9c00 100%);
+  color: white;
+  padding: 8rem 0 4rem;
+  text-align: center;
+}
+
+.title {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contactSection {
+  padding: 5rem 0;
+  background-color: var(--bg-white);
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+@media screen and (max-width: 900px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.infoCard {
+  background: var(--bg-light);
+  padding: 3rem;
+  border-radius: 16px;
+  height: 100%;
+}
+
+.infoTitle {
+  font-size: 2rem;
+  color: #3b79b9;
+  margin-bottom: 2rem;
+}
+
+.infoItem {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  align-items: flex-start;
+}
+
+.infoIcon {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #3b79b9, #ff9c00);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.infoContent h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.infoContent p {
+  color: var(--text-gray);
+  line-height: 1.5;
+}
+
+.formCard {
+  background: white;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(59, 121, 185, 0.08);
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+
+.formControl {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: var(--transition-smooth);
+  background: var(--bg-light);
+}
+
+.formControl:focus {
+  outline: none;
+  border-color: #3b79b9;
+  box-shadow: 0 0 0 3px rgba(59, 121, 185, 0.1);
+  background: white;
+}
+
+textarea.formControl {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.mapSection {
+  height: 400px;
+  width: 100%;
+  background: var(--bg-light);
+  position: relative;
+}
